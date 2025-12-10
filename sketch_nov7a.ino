@@ -23,7 +23,7 @@ void loop() {
   delay(1000);
 
   setColor(0, 255, 255);
-  Serial.println("cyan");
+  Serial.println("tsüaan");
   delay(1000);
 }
 
